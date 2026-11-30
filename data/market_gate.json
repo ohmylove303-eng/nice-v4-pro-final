@@ -1,18 +1,18 @@
 {
-  "gate": "RED",
-  "score": 28,
-  "action": "Cash is King / Short / Hedging",
+  "gate": "YELLOW",
+  "score": 44,
+  "action": "Cautious / Quality Only / No Leverage",
   "reasons": [
-    "[SPY] Price < MA200 (Long-term Downtrend)",
+    "[SPY] Price > MA200 (Long-term Uptrend)",
     "[SPY] MA50 > MA200 (Golden Cross Alignment)",
     "[QQQ] Price < MA200 (Long-term Downtrend)",
     "[QQQ] MA50 > MA200 (Golden Cross Alignment)",
     "[VIX] VIX is falling (Below MA20)"
   ],
-  "timestamp": "2026-11-29T17:30:34.296406",
+  "timestamp": "2026-11-30T22:05:02.022998",
   "indices": {
-    "SPY": 728.32,
-    "QQQ": 650.99,
-    "VIX": 23.81
+    "SPY": 732.92,
+    "QQQ": 658.15,
+    "VIX": 21.96
   }
 }
