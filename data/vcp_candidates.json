@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-07T22:36:15.547998",
+  "timestamp": "2026-12-08T21:13:58.376403",
   "candidates": [
     {
-      "ticker": "AAPL",
-      "price": 349.46,
-      "from_52w_high": -2.53,
+      "ticker": "PLTR",
+      "price": 184.42,
+      "from_52w_high": -11.78,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     }
