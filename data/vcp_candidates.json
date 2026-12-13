@@ -1,13 +1,5 @@
 {
-  "timestamp": "2026-12-12T02:15:40.079550",
-  "candidates": [
-    {
-      "ticker": "VRTX",
-      "price": NaN,
-      "from_52w_high": NaN,
-      "pattern": "VCP (Tightening)",
-      "stage": "2 (Uptrend)"
-    }
-  ],
-  "count": 1
+  "timestamp": "2026-12-13T01:01:24.810770",
+  "candidates": [],
+  "count": 0
 }
