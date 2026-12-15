@@ -1,5 +1,13 @@
 {
-  "timestamp": "2026-12-14T00:38:30.034291",
-  "candidates": [],
-  "count": 0
+  "timestamp": "2026-12-15T06:14:41.641412",
+  "candidates": [
+    {
+      "ticker": "ZS",
+      "price": 253.71,
+      "from_52w_high": -16.2,
+      "pattern": "VCP (Tightening)",
+      "stage": "2 (Uptrend)"
+    }
+  ],
+  "count": 1
 }
