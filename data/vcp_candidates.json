@@ -1,34 +1,20 @@
 {
-  "timestamp": "2026-12-16T04:11:36.546480",
+  "timestamp": "2026-12-16T19:22:21.924021",
   "candidates": [
     {
-      "ticker": "AMZN",
-      "price": NaN,
-      "from_52w_high": NaN,
-      "pattern": "VCP (Tightening)",
-      "stage": "2 (Uptrend)"
-    },
-    {
       "ticker": "PLTR",
-      "price": NaN,
-      "from_52w_high": NaN,
+      "price": 182.94,
+      "from_52w_high": -12.49,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "ZS",
-      "price": NaN,
-      "from_52w_high": NaN,
-      "pattern": "VCP (Tightening)",
-      "stage": "2 (Uptrend)"
-    },
-    {
-      "ticker": "VRTX",
-      "price": NaN,
-      "from_52w_high": NaN,
+      "price": 264.05,
+      "from_52w_high": -12.78,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     }
   ],
-  "count": 4
+  "count": 2
 }
