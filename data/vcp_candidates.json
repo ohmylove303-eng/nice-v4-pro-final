@@ -1,34 +1,27 @@
 {
-  "timestamp": "2026-12-17T15:44:07.534159",
+  "timestamp": "2026-12-18T15:41:17.962426",
   "candidates": [
     {
-      "ticker": "PLTR",
-      "price": 189.36,
-      "from_52w_high": -9.42,
-      "pattern": "VCP (Tightening)",
-      "stage": "2 (Uptrend)"
-    },
-    {
       "ticker": "CRWD",
-      "price": 240.72,
-      "from_52w_high": -13.68,
+      "price": 261.36,
+      "from_52w_high": -6.28,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "PANW",
-      "price": 458.12,
-      "from_52w_high": -2.76,
+      "price": 501.89,
+      "from_52w_high": 0.0,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "ZS",
-      "price": 268.32,
-      "from_52w_high": -11.37,
+      "price": 291.84,
+      "from_52w_high": -3.6,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     }
   ],
-  "count": 4
+  "count": 3
 }
