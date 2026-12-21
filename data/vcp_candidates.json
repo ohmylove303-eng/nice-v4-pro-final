@@ -1,13 +1,27 @@
 {
-  "timestamp": "2026-12-20T15:11:08.087786",
+  "timestamp": "2026-12-21T18:42:46.313034",
   "candidates": [
     {
+      "ticker": "META",
+      "price": 725.52,
+      "from_52w_high": -6.63,
+      "pattern": "VCP (Tightening)",
+      "stage": "2 (Uptrend)"
+    },
+    {
+      "ticker": "SNOW",
+      "price": 298.04,
+      "from_52w_high": -19.21,
+      "pattern": "VCP (Tightening)",
+      "stage": "2 (Uptrend)"
+    },
+    {
       "ticker": "ZS",
-      "price": 284.45,
-      "from_52w_high": -6.04,
+      "price": 285.62,
+      "from_52w_high": -5.66,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     }
   ],
-  "count": 1
+  "count": 3
 }
