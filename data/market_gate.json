@@ -8,13 +8,13 @@
     "[SPY] Price > MA20 (Short-term Momentum)",
     "[QQQ] Price < MA200 (Long-term Downtrend)",
     "[QQQ] Price > MA20 (Short-term Momentum)",
-    "[VIX] VIX is Low (17.20 < 20)",
+    "[VIX] VIX is Low (17.82 < 20)",
     "[VIX] VIX is falling (Below MA20)"
   ],
-  "timestamp": "2026-12-21T18:42:39.904332",
+  "timestamp": "2026-12-22T16:37:11.502384",
   "indices": {
-    "SPY": 730.55,
-    "QQQ": 676.2,
-    "VIX": 17.2
+    "SPY": 726.34,
+    "QQQ": 665.29,
+    "VIX": 17.82
   }
 }
