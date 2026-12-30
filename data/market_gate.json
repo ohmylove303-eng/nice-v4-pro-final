@@ -1,22 +1,21 @@
 {
   "gate": "YELLOW",
-  "score": 71,
+  "score": 46,
   "action": "Cautious / Quality Only / No Leverage",
   "reasons": [
-    "[SPY] Price > MA200 (Long-term Uptrend)",
+    "[SPY] Price < MA200 (Long-term Downtrend)",
     "[SPY] MA50 > MA200 (Golden Cross Alignment)",
-    "[SPY] Price > MA50 (Mid-term Uptrend)",
     "[SPY] Price > MA20 (Short-term Momentum)",
     "[QQQ] Price < MA200 (Long-term Downtrend)",
     "[QQQ] Price > MA50 (Mid-term Uptrend)",
     "[QQQ] Price > MA20 (Short-term Momentum)",
-    "[VIX] VIX is Low (15.59 < 20)",
+    "[VIX] VIX is Low (16.38 < 20)",
     "[VIX] VIX is falling (Below MA20)"
   ],
-  "timestamp": "2026-12-29T17:03:54.021134",
+  "timestamp": "2026-12-30T16:56:27.861166",
   "indices": {
-    "SPY": 736.15,
-    "QQQ": 676.69,
-    "VIX": 15.59
+    "SPY": 731.79,
+    "QQQ": 671.5,
+    "VIX": 16.38
   }
 }

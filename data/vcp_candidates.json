@@ -1,76 +1,69 @@
 {
-  "timestamp": "2026-12-29T17:04:06.670890",
+  "timestamp": "2026-12-30T16:56:39.044160",
   "candidates": [
     {
       "ticker": "AMZN",
-      "price": 272.8,
-      "from_52w_high": -3.95,
+      "price": 273.31,
+      "from_52w_high": -3.77,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "META",
-      "price": 724.78,
-      "from_52w_high": -6.72,
+      "price": 707.06,
+      "from_52w_high": -9.0,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "PLTR",
-      "price": 208.61,
-      "from_52w_high": -0.21,
+      "price": 212.26,
+      "from_52w_high": 0.0,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "NET",
-      "price": 398.51,
+      "price": 423.77,
       "from_52w_high": 0.0,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "CRWD",
-      "price": 263.28,
-      "from_52w_high": -5.59,
+      "price": 276.82,
+      "from_52w_high": -0.73,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "PANW",
-      "price": 508.75,
+      "price": 530.53,
       "from_52w_high": 0.0,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "ZS",
-      "price": 294.07,
-      "from_52w_high": -2.87,
+      "price": 309.49,
+      "from_52w_high": 0.0,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "SHOP",
-      "price": 176.28,
-      "from_52w_high": -2.06,
-      "pattern": "VCP (Tightening)",
-      "stage": "2 (Uptrend)"
-    },
-    {
-      "ticker": "REGN",
-      "price": 1046.39,
-      "from_52w_high": -1.33,
+      "price": 177.22,
+      "from_52w_high": -1.54,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "URI",
-      "price": 1133.31,
-      "from_52w_high": -5.29,
+      "price": 1122.02,
+      "from_52w_high": -6.23,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     }
   ],
-  "count": 10
+  "count": 9
 }
