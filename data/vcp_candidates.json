@@ -1,69 +1,62 @@
 {
-  "timestamp": "2026-12-31T17:04:37.920369",
+  "timestamp": "2027-01-01T17:12:33.842592",
   "candidates": [
     {
       "ticker": "AMZN",
-      "price": 268.32,
-      "from_52w_high": -5.53,
+      "price": 270.02,
+      "from_52w_high": -4.93,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "META",
-      "price": 695.24,
-      "from_52w_high": -10.52,
+      "price": 703.13,
+      "from_52w_high": -9.51,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "PLTR",
-      "price": 208.63,
-      "from_52w_high": -2.01,
+      "price": 210.54,
+      "from_52w_high": -1.12,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "NET",
-      "price": 407.4,
-      "from_52w_high": -2.3,
+      "price": 410.41,
+      "from_52w_high": -1.58,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "CRWD",
-      "price": 267.33,
-      "from_52w_high": -4.13,
+      "price": 269.57,
+      "from_52w_high": -3.33,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "PANW",
-      "price": 510.95,
-      "from_52w_high": -2.29,
+      "price": 514.17,
+      "from_52w_high": -1.67,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "ZS",
-      "price": 298.5,
-      "from_52w_high": -1.94,
+      "price": 301.12,
+      "from_52w_high": -1.07,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     },
     {
       "ticker": "SHOP",
-      "price": 170.52,
-      "from_52w_high": -5.26,
-      "pattern": "VCP (Tightening)",
-      "stage": "2 (Uptrend)"
-    },
-    {
-      "ticker": "REGN",
-      "price": 1028.54,
-      "from_52w_high": -3.01,
+      "price": 172.11,
+      "from_52w_high": -4.38,
       "pattern": "VCP (Tightening)",
       "stage": "2 (Uptrend)"
     }
   ],
-  "count": 9
+  "count": 8
 }

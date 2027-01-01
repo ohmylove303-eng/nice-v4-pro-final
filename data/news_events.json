@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-31T17:04:28.061965",
+  "timestamp": "2027-01-01T17:12:22.244091",
   "earnings": [
     {
       "ticker": "MSFT",
       "date": "2027-01-27",
-      "days_left": 27
+      "days_left": 26
     },
     {
       "ticker": "TSLA",
       "date": "2027-01-27",
-      "days_left": 27
+      "days_left": 26
     },
     {
       "ticker": "AAPL",
       "date": "2027-01-28",
-      "days_left": 28
+      "days_left": 27
     },
     {
       "ticker": "NVDA",
       "date": "2027-02-24",
-      "days_left": 55
+      "days_left": 54
     }
   ],
   "news": [
